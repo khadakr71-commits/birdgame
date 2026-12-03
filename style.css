@@ -41,3 +41,8 @@ body{background:radial-gradient(ellipse at 82% 7%,rgba(122,159,180,.1),transpare
 .hero-copy>.profile-location{font-size:12px}
 .hero-copy>.hero-actions{margin-top:18px;gap:10px}
 .hero-copy>.hero-actions .button{padding:9px 13px;gap:10px;font-size:12px}
+
+/* Use the open left area for the profile text and keep its links together */
+.hero{width:100%;max-width:1280px;grid-template-columns:minmax(0,1fr) minmax(260px,340px);gap:48px;padding-left:32px;padding-right:32px}
+.hero-copy{justify-self:start;width:100%;max-width:620px;margin-left:0}
+@media(max-width:700px){.hero{grid-template-columns:1fr;gap:5px;padding-left:20px;padding-right:20px}}
