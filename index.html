@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="My personal website, projects and games.">
+  <meta name="description" content="A personal portfolio, projects and Bird Shooter game.">
   <title>My Space | Personal Website</title>
   <link rel="stylesheet" href="style.css">
 </head>
@@ -12,11 +12,8 @@
     <a class="brand" href="index.html"><span class="brand-mark">M</span> MySpace<span class="dot">.</span></a>
     <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
     <nav class="nav" id="mainNav">
-      <a class="active" href="#home">Home</a>
-      <a href="#about">About</a>
-      <a href="#projects">Projects</a>
-      <a class="game-link" href="game.html">🎮 Bird Game</a>
-      <a href="#contact">Contact</a>
+      <a class="active" href="#home">Home</a><a href="#about">About</a><a href="#projects">Projects</a>
+      <a class="game-link" href="game.html">🎮 Bird Game</a><a href="#contact">Contact</a><a href="admin.html">Admin</a>
     </nav>
   </header>
 
@@ -24,8 +21,9 @@
     <section class="hero" id="home">
       <div class="hero-copy">
         <p class="eyebrow"><span class="status-dot"></span> WELCOME TO MY WEBSITE</p>
-        <h1>Hello, welcome to<br><span>my digital space.</span></h1>
-        <p class="hero-text">A place to share my work, explore projects and have a little fun. Take a look around!</p>
+        <h1 id="heroTitle">Hello, welcome to<br><span>my digital space.</span></h1>
+        <p class="hero-text" id="heroText">A place to share my work, explore projects and have a little fun. Take a look around!</p>
+        <p class="profile-location" id="profileLocation" hidden></p>
         <div class="hero-actions">
           <a class="button primary" href="#projects">Explore Projects <span>↗</span></a>
           <a class="button secondary" href="game.html">Play Bird Game <span>→</span></a>
@@ -33,7 +31,7 @@
       </div>
       <div class="hero-art" aria-label="Decorative illustration">
         <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-        <div class="planet">✦</div><div class="float-card card-top">✧ Creative ideas</div>
+        <div class="planet" id="heroPlanet">✦</div><div class="float-card card-top">✧ Creative ideas</div>
         <div class="float-card card-bottom">⌘ Building things</div>
       </div>
     </section>
@@ -41,7 +39,7 @@
     <section class="section about" id="about">
       <p class="eyebrow">A LITTLE INTRODUCTION</p>
       <h2>About <span>me</span></h2>
-      <p class="section-text">I enjoy learning technology, exploring new ideas and building useful digital projects. This website is my small corner of the internet.</p>
+      <p class="section-text" id="aboutText">I enjoy learning technology, exploring new ideas and building useful digital projects. This website is my small corner of the internet.</p>
     </section>
 
     <section class="section projects" id="projects">
@@ -55,15 +53,43 @@
 
     <section class="section contact" id="contact">
       <p class="eyebrow">LET'S CONNECT</p><h2>Get in <span>touch</span></h2>
-      <p class="section-text">Want to talk about a project or share an idea? Add your preferred contact details here.</p>
-      <a class="button secondary" href="mailto:hello@example.com">Email me ↗</a>
-      <p class="edit-note">Tip: Replace this sample email with your own email address.</p>
+      <p class="section-text" id="contactText">Want to talk about a project or share an idea? Add a contact link in the admin dashboard if you would like to share one.</p>
+      <a class="button secondary" id="contactLink" hidden target="_blank" rel="noopener noreferrer">Open contact link ↗</a>
     </section>
   </main>
 
-  <footer><a class="brand" href="#home">MySpace<span class="dot">.</span></a><span>Made with curiosity · © <span id="year"></span></span></footer>
+  <footer><a class="brand" href="#home">MySpace<span class="dot">.</span></a><span>Made with curiosity · © <span id="year"></span></span><a class="admin-footer" href="admin.html">Edit portfolio</a></footer>
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
+    try {
+      const profile = JSON.parse(localStorage.getItem('birdgamePortfolioProfile') || '{}');
+      if (profile.name) document.getElementById('heroTitle').innerHTML = 'Hello, I’m ' + escapeText(profile.name) + '<br><span>Welcome to my space.</span>';
+      if (profile.headline) document.getElementById('heroText').textContent = profile.headline;
+      if (profile.about) document.getElementById('aboutText').textContent = profile.about;
+      if (profile.location) {
+        const location = document.getElementById('profileLocation');
+        location.textContent = profile.location;
+        location.hidden = false;
+      }
+      if (profile.contact && /^https?:\/\//i.test(profile.contact)) {
+        const link = document.getElementById('contactLink');
+        link.href = profile.contact;
+        link.hidden = false;
+      }
+      if (profile.photo) {
+        const image = document.createElement('img');
+        image.className = 'hero-profile-photo';
+        image.src = profile.photo;
+        image.alt = profile.name ? 'Photo of ' + profile.name : 'Profile photo';
+        document.querySelector('.hero-art').append(image);
+        document.getElementById('heroPlanet').hidden = true;
+      }
+    } catch (_) { /* Keep the original portfolio text if saved browser data is unavailable. */ }
+    function escapeText(value) {
+      const span = document.createElement('span');
+      span.textContent = value;
+      return span.innerHTML;
+    }
     const toggle = document.getElementById('menuToggle');
     const nav = document.getElementById('mainNav');
     toggle.addEventListener('click', () => {
