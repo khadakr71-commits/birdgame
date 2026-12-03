@@ -70,3 +70,11 @@ body{background:radial-gradient(ellipse at 82% 7%,rgba(122,159,180,.1),transpare
 @media(max-width:700px){
   .hero-copy>.profile-social-group{left:20px;top:58%;transform:none}
 }
+
+/* Put the links in the left gutter without covering the introduction */
+.hero-copy{position:static}
+.hero-copy>.profile-social-group{left:0;top:54%;width:124px;max-width:124px;margin:0;transform:none}
+.hero-copy>.profile-social-group .profile-social-links a{box-sizing:border-box;width:122px;min-width:0;max-width:100%;padding:4px 6px;font-size:10px}
+@media(max-width:700px){
+  .hero-copy>.profile-social-group{left:0;top:58%;width:124px;max-width:124px}
+}
