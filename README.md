@@ -1,57 +1,34 @@
 # Birdgame — Personal Website + Bird Shooter
 
-A responsive personal website with a browser-playable Bird Shooter mini-game.
+A responsive personal website with a browser-playable Bird Shooter mini-game and a browser-based portfolio editor.
 
-## 1. Download the project in Windows Terminal / CMD
+## Download and run locally
 
-Install Git for Windows first if `git` is not recognized. Then run:
+Install Git for Windows if `git` is not recognized, then run:
 
 ```bat
 git clone https://github.com/khadakr71-commits/birdgame.git
 cd birdgame
-```
-
-## 2. Open the website on localhost
-
-Run this command inside the project folder:
-
-```bat
 python -m http.server 8000
 ```
 
-Then open this address in your browser:
+Open http://localhost:8000. Play the game at http://localhost:8000/game.html and edit the portfolio at http://localhost:8000/admin.html.
 
-http://localhost:8000
+On Windows, `run_local.bat` starts the local web server. Use `git pull` or `update.bat` to download later updates.
 
-To play the game directly:
+## Portfolio dashboard
 
-http://localhost:8000/game.html
-
-Keep the terminal window open while using the local website. Press `Ctrl + C` in the terminal to stop the server.
-
-## 3. Update the project later
-
-Open CMD / Terminal inside the `birdgame` folder and run:
-
-```bat
-git pull
-```
-
-Or double-click `update.bat` on Windows.
-
-## 4. Quick start on Windows
-
-Double-click `run_local.bat` to start the local web server and open the website in your browser.
+Open **Admin** from the home page to add a display name, headline, introduction, optional location, optional contact URL, and a profile photo. The dashboard saves these details in the current browser's local storage. They are available in that same browser and device; this static site does not upload the photo or profile data to GitHub or synchronize them to other visitors.
 
 ## Project files
 
-- `index.html` — home page and navigation
+- `index.html` — portfolio home page and navigation
+- `admin.html`, `admin.js`, `admin.css` — portfolio editor
 - `style.css` — responsive dark theme design
-- `game.html` — Bird Shooter game page
-- `game.js` — browser game logic
+- `game.html`, `game.js` — Bird Shooter game
 - `main.py` — standalone Python/Tkinter version of the game
 - `run_local.bat` — starts the website locally
-- `update.bat` — downloads the latest GitHub updates
+- `update.bat` — pulls GitHub updates
 
 ## Requirements
 
