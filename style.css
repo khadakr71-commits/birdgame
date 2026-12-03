@@ -8,4 +8,4 @@
 
 
 
-.profile-social-group{margin-top:21px}.profile-social-links{display:flex;flex-direction:column;align-items:flex-start;gap:9px;margin-top:8px}.profile-social-links a{display:inline-flex;align-items:center;min-width:190px;padding:8px 12px;border:1px solid var(--line);border-radius:9px;background:rgba(255,255,255,.03);color:#cbd5e9;text-decoration:none;font-size:13px;font-weight:700}.profile-social-links a:hover{border-color:rgba(87,214,208,.5);color:var(--cyan);background:rgba(87,214,208,.06)}
+.profile-social-group{margin-top:18px}.profile-social-links{display:flex;flex-direction:column;align-items:flex-start;gap:6px;margin-top:7px}.profile-social-links a{display:inline-flex;align-items:center;min-width:150px;padding:5px 9px;border:1px solid var(--line);border-radius:8px;background:rgba(255,255,255,.03);color:#cbd5e9;text-decoration:none;font-size:12px;font-weight:700}.profile-social-links a:hover{border-color:rgba(87,214,208,.5);color:var(--cyan);background:rgba(87,214,208,.06)}
