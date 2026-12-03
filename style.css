@@ -30,3 +30,14 @@ body{background:radial-gradient(ellipse at 82% 7%,rgba(122,159,180,.1),transpare
 
 .profile-name-caption{position:absolute;top:calc(50% + 78px);left:50%;transform:translateX(-50%);margin:0;padding:4px 10px;border:1px solid rgba(196,210,230,.1);border-radius:8px;background:rgba(12,18,32,.62);color:#cbd5e9;font-size:12px;font-weight:600;letter-spacing:.08em;text-align:center;white-space:nowrap}
 @media(max-width:700px){.profile-name-caption{top:calc(50% + 57px)}.card-bottom{right:4%;left:auto}}
+
+
+/* Compact left-side profile introduction */
+.hero-copy{text-align:left;max-width:520px}
+.hero{grid-template-columns:minmax(0,1.1fr) minmax(260px,.9fr);gap:52px}
+.hero h1{font-size:clamp(32px,5vw,50px);line-height:1.12;letter-spacing:-2px;margin:14px 0}
+.hero-copy>.eyebrow{font-size:10px;letter-spacing:1.7px;margin-bottom:8px}
+.hero-copy>.hero-text{max-width:470px;font-size:14px;line-height:1.55;margin-bottom:11px}
+.hero-copy>.profile-location{font-size:12px}
+.hero-copy>.hero-actions{margin-top:18px;gap:10px}
+.hero-copy>.hero-actions .button{padding:9px 13px;gap:10px;font-size:12px}
