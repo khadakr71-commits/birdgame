@@ -62,3 +62,11 @@ body{background:radial-gradient(ellipse at 82% 7%,rgba(122,159,180,.1),transpare
   .hero-copy>.profile-social-group{justify-self:start;margin-left:0}
   .hero-copy>.profile-social-group .profile-social-links{align-items:flex-start}
 }
+
+/* Move only the social links into the open left area; keep the profile and intro in place */
+.hero{position:relative}
+.hero-copy>.profile-social-group{position:absolute;left:28px;top:50%;z-index:2;width:max-content;max-width:calc(100% - 40px);margin:0;transform:translateY(-50%)}
+.hero-copy>.profile-social-group .profile-social-links a{width:153px;max-width:100%}
+@media(max-width:700px){
+  .hero-copy>.profile-social-group{left:20px;top:58%;transform:none}
+}
