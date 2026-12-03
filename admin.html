@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Edit your Birdgame portfolio on this browser.">
+  <title>Portfolio dashboard | MySpace</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">M</span> MySpace<span class="dot">.</span></a>
+    <nav class="nav admin-nav"><a href="index.html">View portfolio ↗</a><a class="game-link" href="game.html">🎮 Bird Game</a></nav>
+  </header>
+  <main class="dashboard">
+    <div class="dashboard-heading">
+      <div><p class="eyebrow">YOUR PORTFOLIO</p><h1>Admin <span>dashboard</span></h1><p class="section-text">Add only the details you want to share. Leave fields blank to keep them off your portfolio.</p></div>
+      <a class="button secondary" href="index.html">View portfolio ↗</a>
+    </div>
+    <form id="profileForm" class="editor-card">
+      <section class="editor-section">
+        <h2>Profile photo</h2>
+        <p class="editor-help">Choose a photo from this device. It will be saved in this browser.</p>
+        <div class="photo-row"><div class="photo-preview" id="photoPreview" aria-label="Profile photo preview">✦</div><label class="button secondary upload-button" for="photoInput">Choose photo<input id="photoInput" type="file" accept="image/*"></label><button class="text-button" id="removePhoto" type="button">Remove photo</button></div>
+      </section>
+      <section class="editor-section">
+        <h2>About you</h2>
+        <div class="form-grid">
+          <label>Display name<input name="name" maxlength="80" autocomplete="name" placeholder="Your name"></label>
+          <label>Headline<input name="headline" maxlength="120" placeholder="What you do or are interested in"></label>
+          <label class="wide-field">About<textarea name="about" rows="4" maxlength="700" placeholder="A short introduction, in your own words"></textarea></label>
+          <label>Location (optional)<input name="location" maxlength="100" autocomplete="address-level2" placeholder="City or region"></label>
+          <label>Contact link (optional)<input name="contact" maxlength="240" type="url" placeholder="https://…"></label>
+        </div>
+      </section>
+      <div class="form-actions"><button class="button primary" type="submit">Save on this device</button><button class="button secondary" id="resetProfile" type="button">Clear saved profile</button><span id="saveStatus" role="status" aria-live="polite"></span></div>
+      <p class="storage-note">Saved data stays in this browser and is not sent to GitHub or other visitors. Use the same browser to edit and preview it.</p>
+    </form>
+  </main>
+  <script src="admin.js"></script>
+</body>
+</html>
