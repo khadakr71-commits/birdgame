@@ -27,3 +27,6 @@ body{background:radial-gradient(ellipse at 82% 7%,rgba(122,159,180,.1),transpare
 .profile-social-links a{min-width:122px;padding:4px 8px;border-radius:7px;font-size:11px;background:rgba(255,255,255,.025)}
 .profile-social-links a:hover{background:rgba(125,184,178,.07)}
 @media(max-width:700px){.hero{min-height:0;padding-top:38px;padding-bottom:45px}.hero-art{height:215px}.profile-placeholder{width:104px;height:104px}.profile-photo{width:104px;height:104px}.orbit-one{width:210px;height:145px}.orbit-two{width:155px;height:215px}.card-top{top:18px}.card-bottom{bottom:18px}}
+
+.profile-name-caption{position:absolute;top:calc(50% + 78px);left:50%;transform:translateX(-50%);margin:0;padding:4px 10px;border:1px solid rgba(196,210,230,.1);border-radius:8px;background:rgba(12,18,32,.62);color:#cbd5e9;font-size:12px;font-weight:600;letter-spacing:.08em;text-align:center;white-space:nowrap}
+@media(max-width:700px){.profile-name-caption{top:calc(50% + 57px)}.card-bottom{right:4%;left:auto}}
