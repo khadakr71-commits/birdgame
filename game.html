@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bird Shooter | MySpace</title><link rel="stylesheet" href="style.css">
+  <style>
+    .game-wrap{max-width:900px;margin:55px auto 90px;padding:0 22px}.game-top{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}.game-top h1{font-size:clamp(32px,5vw,48px);margin:8px 0}.game-panel{margin-top:22px;padding:18px;border:1px solid var(--line);border-radius:18px;background:#121a2d}.game-stats{display:flex;justify-content:space-between;color:#dce5fa;font-weight:700;margin-bottom:12px}.game-canvas{display:block;width:100%;height:auto;border-radius:12px;background:#9bdcff;cursor:crosshair;touch-action:manipulation}.game-controls{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-top:15px;color:var(--muted);font-size:13px}.game-controls button{border:0;cursor:pointer}.game-message{color:#b9c5dc}.back-link{color:#c0b8ff;text-decoration:none;font-weight:700}
+  </style>
+</head>
+<body>
+  <header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">M</span> MySpace<span class="dot">.</span></a><nav class="nav" style="display:flex"><a href="index.html">Home</a><a class="game-link active" href="game.html">🎮 Bird Game</a></nav></header>
+  <main class="game-wrap">
+    <div class="game-top"><div><p class="eyebrow">MINI ARCADE</p><h1>Bird <span>Shooter</span></h1><p class="section-text">Click or tap the flying birds to score points before time runs out.</p></div><a class="back-link" href="index.html">← Back to website</a></div>
+    <section class="game-panel">
+      <div class="game-stats"><span id="score">Score: 0</span><span id="time">Time: 30s</span></div>
+      <canvas id="game" class="game-canvas" width="840" height="460" aria-label="Bird shooter game area"></canvas>
+      <div class="game-controls"><span id="message" class="game-message">Press Start Game, then tap the birds!</span><button class="button primary" id="start">Start Game ↗</button></div>
+    </section>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
