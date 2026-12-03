@@ -3,93 +3,96 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="A personal portfolio, projects and Bird Shooter game.">
-  <title>My Space | Personal Website</title>
+  <meta name="description" content="Khadak Rokaya — Fiber Technician, technology learner and personal projects.">
+  <title>Khadak Rokaya | Personal Portfolio</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="site-header">
-    <a class="brand" href="index.html"><span class="brand-mark">M</span> MySpace<span class="dot">.</span></a>
+    <a class="brand" href="#home"><span class="brand-mark">K</span> Khadak<span class="dot">.</span></a>
     <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
     <nav class="nav" id="mainNav">
-      <a class="active" href="#home">Home</a><a href="#about">About</a><a href="#projects">Projects</a>
-      <a class="game-link" href="game.html">🎮 Bird Game</a><a href="#contact">Contact</a><a href="admin.html">Admin</a>
+      <a class="active" href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a>
+      <a href="#experience">Experience</a><a href="#projects">Projects</a><a class="game-link" href="game.html">🎮 Bird Game</a><a href="#contact">Contact</a>
     </nav>
   </header>
 
   <main>
     <section class="hero" id="home">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="status-dot"></span> WELCOME TO MY WEBSITE</p>
-        <h1 id="heroTitle">Hello, welcome to<br><span>my digital space.</span></h1>
-        <p class="hero-text" id="heroText">A place to share my work, explore projects and have a little fun. Take a look around!</p>
-        <p class="profile-location" id="profileLocation" hidden></p>
+        <p class="eyebrow"><span class="status-dot"></span> PERSONAL PORTFOLIO</p>
+        <h1>Hello, I’m<br><span>Khadak Rokaya.</span></h1>
+        <p class="hero-text">Fiber Technician at WorldLink Communications Ltd. Interested in fiber-optic networks, internet technology, troubleshooting and building useful digital projects.</p>
+        <p class="profile-location">Nepal</p>
         <div class="hero-actions">
-          <a class="button primary" href="#projects">Explore Projects <span>↗</span></a>
+          <a class="button primary" href="#about">About Me <span>↗</span></a>
           <a class="button secondary" href="game.html">Play Bird Game <span>→</span></a>
         </div>
+        <a class="github-link" href="https://github.com/khadakr71-commits" target="_blank" rel="noopener noreferrer">GitHub: @khadakr71-commits ↗</a>
       </div>
-      <div class="hero-art" aria-label="Decorative illustration">
+      <div class="hero-art profile-art" aria-label="Profile photo placeholder">
         <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-        <div class="planet" id="heroPlanet">✦</div><div class="float-card card-top">✧ Creative ideas</div>
-        <div class="float-card card-bottom">⌘ Building things</div>
+        <div class="profile-placeholder"><span>KR</span><small>PROFILE PHOTO</small></div>
+        <div class="float-card card-top">⌁ Fiber &amp; Networking</div>
+        <div class="float-card card-bottom">✧ Learning every day</div>
       </div>
     </section>
 
     <section class="section about" id="about">
-      <p class="eyebrow">A LITTLE INTRODUCTION</p>
+      <p class="eyebrow">WHO I AM</p>
       <h2>About <span>me</span></h2>
-      <p class="section-text" id="aboutText">I enjoy learning technology, exploring new ideas and building useful digital projects. This website is my small corner of the internet.</p>
+      <p class="section-text">My name is Khadak Rokaya. I work as a Fiber Technician at WorldLink Communications Ltd. My work and learning interests include FTTH fiber networks, GPON technology, network equipment, internet troubleshooting and field operations. I enjoy learning practical technical skills and exploring how technology works.</p>
+      <p class="section-text">I have completed +2 in Management and I am interested in continuing my Bachelor’s studies while developing my technical career.</p>
+    </section>
+
+    <section class="section skills" id="skills">
+      <p class="eyebrow">TECHNICAL INTERESTS</p>
+      <h2>Skills &amp; <span>learning</span></h2>
+      <p class="section-text">Areas I work with, practise or continue learning:</p>
+      <div class="skill-list">
+        <span>FTTH / GPON</span><span>Fiber Optic Installation</span><span>OLT / ONU / ONT</span>
+        <span>Fiber Splicing</span><span>OTDR &amp; Power Meter</span><span>Optical Power / dBm</span>
+        <span>Network Troubleshooting</span><span>Switching &amp; VLAN Basics</span><span>Ping / Traceroute</span>
+      </div>
+    </section>
+
+    <section class="section experience" id="experience">
+      <p class="eyebrow">CAREER &amp; EDUCATION</p>
+      <h2>My <span>journey</span></h2>
+      <div class="timeline-card">
+        <span class="timeline-mark"></span>
+        <div><p class="project-type">PROFESSIONAL EXPERIENCE</p><h3>Fiber Technician</h3><p class="timeline-place">WorldLink Communications Ltd. · Nepal</p><p class="section-text">Fiber and FTTH field work, installation and troubleshooting, optical signal checking and customer internet service support.</p></div>
+      </div>
+      <div class="timeline-card">
+        <span class="timeline-mark"></span>
+        <div><p class="project-type">EDUCATION</p><h3>+2 Management</h3><p class="timeline-place">Completed</p><p class="section-text">Interested in pursuing Bachelor’s studies alongside professional growth.</p></div>
+      </div>
     </section>
 
     <section class="section projects" id="projects">
-      <div class="section-heading"><div><p class="eyebrow">WHAT I'M BUILDING</p><h2>Featured <span>projects</span></h2></div></div>
+      <p class="eyebrow">WHAT I'M BUILDING</p>
+      <h2>My <span>projects</span></h2>
       <article class="project-card">
         <div class="project-icon">🐦</div>
-        <div class="project-info"><p class="project-type">MINI GAME · PYTHON / WEB</p><h3>Bird Shooter</h3><p>A quick arcade game. Click the flying birds, collect points and beat the timer.</p><a href="game.html" class="text-link">Open the game ↗</a></div>
+        <div class="project-info"><p class="project-type">WEB GAME · HTML / CSS / JAVASCRIPT</p><h3>Bird Shooter</h3><p>A simple browser arcade game. Click or tap the flying birds, collect points and beat the 30-second timer.</p><a href="game.html" class="text-link">Play Bird Shooter ↗</a></div>
         <a class="project-arrow" href="game.html" aria-label="Open Bird Shooter">↗</a>
+      </article>
+      <article class="project-card github-project">
+        <div class="project-icon">⌘</div>
+        <div class="project-info"><p class="project-type">CODE REPOSITORY</p><h3>My GitHub</h3><p>Explore my coding practice and projects on GitHub.</p><a href="https://github.com/khadakr71-commits" target="_blank" rel="noopener noreferrer" class="text-link">Visit GitHub ↗</a></div>
       </article>
     </section>
 
     <section class="section contact" id="contact">
       <p class="eyebrow">LET'S CONNECT</p><h2>Get in <span>touch</span></h2>
-      <p class="section-text" id="contactText">Want to talk about a project or share an idea? Add a contact link in the admin dashboard if you would like to share one.</p>
-      <a class="button secondary" id="contactLink" hidden target="_blank" rel="noopener noreferrer">Open contact link ↗</a>
+      <p class="section-text">You can explore my projects and connect with me through GitHub. More contact and social links can be added when I provide their profile URLs.</p>
+      <a class="button secondary" href="https://github.com/khadakr71-commits" target="_blank" rel="noopener noreferrer">Connect on GitHub ↗</a>
     </section>
   </main>
 
-  <footer><a class="brand" href="#home">MySpace<span class="dot">.</span></a><span>Made with curiosity · © <span id="year"></span></span><a class="admin-footer" href="admin.html">Edit portfolio</a></footer>
+  <footer><a class="brand" href="#home">Khadak<span class="dot">.</span></a><span>Made with curiosity · © <span id="year"></span></span><a class="admin-footer" href="admin.html">Edit portfolio</a></footer>
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
-    try {
-      const profile = JSON.parse(localStorage.getItem('birdgamePortfolioProfile') || '{}');
-      if (profile.name) document.getElementById('heroTitle').innerHTML = 'Hello, I’m ' + escapeText(profile.name) + '<br><span>Welcome to my space.</span>';
-      if (profile.headline) document.getElementById('heroText').textContent = profile.headline;
-      if (profile.about) document.getElementById('aboutText').textContent = profile.about;
-      if (profile.location) {
-        const location = document.getElementById('profileLocation');
-        location.textContent = profile.location;
-        location.hidden = false;
-      }
-      if (profile.contact && /^https?:\/\//i.test(profile.contact)) {
-        const link = document.getElementById('contactLink');
-        link.href = profile.contact;
-        link.hidden = false;
-      }
-      if (profile.photo) {
-        const image = document.createElement('img');
-        image.className = 'hero-profile-photo';
-        image.src = profile.photo;
-        image.alt = profile.name ? 'Photo of ' + profile.name : 'Profile photo';
-        document.querySelector('.hero-art').append(image);
-        document.getElementById('heroPlanet').hidden = true;
-      }
-    } catch (_) { /* Keep the original portfolio text if saved browser data is unavailable. */ }
-    function escapeText(value) {
-      const span = document.createElement('span');
-      span.textContent = value;
-      return span.innerHTML;
-    }
     const toggle = document.getElementById('menuToggle');
     const nav = document.getElementById('mainNav');
     toggle.addEventListener('click', () => {
