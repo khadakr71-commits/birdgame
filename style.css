@@ -78,3 +78,23 @@ body{background:radial-gradient(ellipse at 82% 7%,rgba(122,159,180,.1),transpare
 @media(max-width:700px){
   .hero-copy>.profile-social-group{left:0;top:58%;width:124px;max-width:124px}
 }
+
+/* Separate the link list, introduction and photo into clear desktop columns */
+.hero{grid-template-columns:150px minmax(0,1fr) minmax(220px,280px);gap:28px}
+.hero-copy{grid-column:2;max-width:none;position:static}
+.hero-art{grid-column:3}
+.hero>.profile-social-group{grid-column:1;grid-row:1;position:static;align-self:center;justify-self:start;width:150px;max-width:100%;margin:0;transform:none}
+.hero>.profile-social-group .profile-social-links{align-items:flex-start}
+.hero>.profile-social-group .profile-social-links a{box-sizing:border-box;width:145px;min-width:0;max-width:100%;padding:5px 8px;font-size:11px}
+@media(max-width:900px) and (min-width:701px){
+ .hero{grid-template-columns:125px minmax(0,1fr) minmax(180px,220px);gap:20px;padding-left:24px;padding-right:24px}
+ .hero>.profile-social-group{width:125px}
+ .hero>.profile-social-group .profile-social-links a{width:120px;font-size:10px}
+}
+@media(max-width:700px){
+ .hero{grid-template-columns:minmax(0,1fr);gap:14px}
+ .hero-art{grid-column:1;grid-row:1}
+ .hero-copy{grid-column:1;grid-row:2}
+ .hero>.profile-social-group{grid-column:1;grid-row:3;align-self:start;width:max-content;max-width:100%}
+ .hero>.profile-social-group .profile-social-links a{width:153px;font-size:11px}
+}
