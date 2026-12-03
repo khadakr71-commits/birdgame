@@ -98,3 +98,8 @@ body{background:radial-gradient(ellipse at 82% 7%,rgba(122,159,180,.1),transpare
  .hero>.profile-social-group{grid-column:1;grid-row:3;align-self:start;width:max-content;max-width:100%}
  .hero>.profile-social-group .profile-social-links a{width:153px;font-size:11px}
 }
+
+/* Brand marks for the personal links list */
+.profile-social-links a{display:flex;align-items:center;gap:8px}
+.profile-social-links .link-icon{display:inline-flex;flex:0 0 16px;width:16px;height:16px;object-fit:contain;align-items:center;justify-content:center}
+.profile-social-links .worldlink-icon{height:16px;border-radius:5px;background:linear-gradient(135deg,#8098bf,#79b8b1);color:#101827;font:700 10px/16px 'Space Grotesk',sans-serif;text-align:center}
