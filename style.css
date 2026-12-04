@@ -103,3 +103,16 @@ body{background:radial-gradient(ellipse at 82% 7%,rgba(122,159,180,.1),transpare
 .profile-social-links a{display:flex;align-items:center;gap:8px}
 .profile-social-links .link-icon{display:inline-flex;flex:0 0 16px;width:16px;height:16px;object-fit:contain;align-items:center;justify-content:center}
 .profile-social-links .worldlink-icon{height:16px;border-radius:5px;background:linear-gradient(135deg,#8098bf,#79b8b1);color:#101827;font:700 10px/16px 'Space Grotesk',sans-serif;text-align:center}
+
+
+/* Nepal Himalaya background */
+body{
+  background:
+    linear-gradient(rgba(5,12,24,.68),rgba(5,12,24,.82)),
+    url("https://images.pexels.com/photos/15065901/pexels-photo-15065901.jpeg?cs=srgb&dl=pexels-ashokjkshetri-15065901.jpg&fm=jpg")
+    center center / cover fixed no-repeat;
+  background-color:#08111d;
+}
+@media(max-width:700px){
+  body{background-attachment:scroll;background-position:center top}
+}
